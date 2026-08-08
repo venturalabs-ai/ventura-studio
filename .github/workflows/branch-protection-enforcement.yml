@@ -12,10 +12,12 @@ jobs:
     env:
       VENTURA_GITHUB_ADMIN_TOKEN: ${{ secrets.VENTURA_GITHUB_ADMIN_TOKEN }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          python-version: '3.12'
+          persist-credentials: false
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: "3.12"
       - name: Require administrative token
         shell: bash
         run: |
@@ -23,5 +25,13 @@ jobs:
             echo "::error::VENTURA_GITHUB_ADMIN_TOKEN is not configured"
             exit 1
           fi
-      - name: Enforce protection on six flagship main branches
+      - name: Enforce protection on live CI repositories
         run: python scripts/enforce_branch_protection.py
+      - name: Upload protection evidence
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: branch-protection-evidence
+          path: metrics/branch-protection.json
+          if-no-files-found: warn
+          retention-days: 30
