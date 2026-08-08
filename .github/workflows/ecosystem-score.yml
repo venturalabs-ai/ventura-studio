@@ -16,18 +16,21 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
   score:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
         with:
           python-version: "3.12"
       - name: Run governance evals
         run: python scripts/run_evals.py
-      - name: Generate evidence-based metrics
+      - name: Generate live evidence-based metrics
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/ecosystem_score.py
@@ -38,8 +41,8 @@ jobs:
             echo "No metric changes"
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "Wemerson Mota de Oliveira"
+          git config user.email "wemerson@venturalabs.ai"
           git add metrics/ecosystem.json
-          git commit -m "chore: update ecosystem metrics"
+          git commit -m "chore: update evidence-backed ecosystem metrics"
           git push
