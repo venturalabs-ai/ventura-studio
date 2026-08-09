@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-09",
+  "owner": "venturalabs-ai",
+  "classification_basis": [
+    "architectural_importance",
+    "current_functionality",
+    "maturity",
+    "ecosystem_role"
+  ],
+  "priorities": {
+    "P0": "core-critical",
+    "P1": "functional-flagship",
+    "P2": "creative-ai",
+    "P3": "domain-lab",
+    "P4": "knowledge-curation",
+    "P5": "quarantine-cleanup"
+  },
+  "recommended_profile_pins": [
+    "ventura.system",
+    "Ventura.SEG",
+    "ventura-pro-agro",
+    "ventura.autor",
+    "ventura.build",
+    "ventura-studio"
+  ],
+  "repositories": [
+    {"name":"ventura.system","priority":"P0","role":"multimodel-control-plane","maturity":"operational-experimental","public_showcase":true},
+    {"name":"Ventura.SEG","priority":"P0","role":"agent-security-runtime","maturity":"implemented-validation-dependent","public_showcase":true},
+    {"name":"ventura.build","priority":"P0","role":"engineering-governance-platform","maturity":"operational","public_showcase":true},
+    {"name":"ventura.toolkit","priority":"P0","role":"shared-agent-sdk","maturity":"operational","public_showcase":false},
+    {"name":"ventura-studio","priority":"P0","role":"ecosystem-governance-catalog","maturity":"operational","public_showcase":true},
+
+    {"name":"ventura-pro-agro","priority":"P1","role":"agriculture-decision-support-app","maturity":"executable-application","public_showcase":true},
+    {"name":"ventura.autor","priority":"P1","role":"multiagent-editorial-framework","maturity":"executable-framework","public_showcase":true},
+    {"name":"ventura-aifree","priority":"P1","role":"ai-tools-web-app","maturity":"functional-client-side-limited","public_showcase":true},
+    {"name":"ventura-agents","priority":"P1","role":"business-agent-library","maturity":"prompt-framework","public_showcase":true},
+    {"name":"ventura-agents-2","priority":"P1","role":"complementary-agent-library","maturity":"prompt-framework","public_showcase":false},
+    {"name":"ventura-pro","priority":"P1","role":"opencode-engineering-agent","maturity":"reusable-agent","public_showcase":true},
+
+    {"name":"ventura-art","priority":"P2","role":"generative-media-prompt-framework","maturity":"framework","public_showcase":true},
+    {"name":"Ventura.ai-animation","priority":"P2","role":"ai-animation-learning-lab","maturity":"functional-scaffold","public_showcase":true},
+    {"name":"ventura-vision","priority":"P2","role":"computer-vision-lab","maturity":"incubation","public_showcase":false},
+    {"name":"ventura-voice","priority":"P2","role":"voice-audio-ai-lab","maturity":"incubation","public_showcase":false},
+    {"name":"ventura-genart","priority":"P2","role":"generative-art-lab","maturity":"incubation","public_showcase":false},
+    {"name":"ventura-social","priority":"P2","role":"social-media-ai-lab","maturity":"incubation","public_showcase":false},
+    {"name":"ventura-game","priority":"P2","role":"game-ai-lab","maturity":"incubation","public_showcase":false},
+
+    {"name":"ventura-bio","priority":"P3","role":"bioinformatics-ai-lab","maturity":"incubation-functional-slice","public_showcase":false},
+    {"name":"ventura-robo","priority":"P3","role":"robotics-ai-lab","maturity":"incubation-functional-slice","public_showcase":false},
+    {"name":"ventura-sec","priority":"P3","role":"defensive-cybersecurity-ai-lab","maturity":"incubation","public_showcase":false},
+
+    {"name":"ventura.learn","priority":"P4","role":"learning-paths","maturity":"curation","public_showcase":false},
+    {"name":"ventura.apis","priority":"P4","role":"api-integration-curation","maturity":"curation","public_showcase":false},
+    {"name":"ventura.roadmap","priority":"P4","role":"roadmaps","maturity":"curation","public_showcase":false},
+    {"name":"ventura.algorithms","priority":"P4","role":"algorithms-knowledge","maturity":"curation","public_showcase":false},
+    {"name":"ventura.interview","priority":"P4","role":"interview-preparation","maturity":"curation","public_showcase":false},
+    {"name":"ventura.awesome","priority":"P4","role":"resource-curation","maturity":"curation","public_showcase":false},
+    {"name":"ventura.opensource","priority":"P4","role":"open-source-curation","maturity":"curation","public_showcase":false},
+
+    {"name":"demo-repository","priority":"P5","role":"none","maturity":"empty-private","public_showcase":false}
+  ]
+}
