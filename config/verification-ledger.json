@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-09",
+  "owner": "venturalabs-ai",
+  "scope": "public repositories accessible to the connected GitHub integration",
+  "repository_inventory": {
+    "count": 28,
+    "source": "config/repository-portfolio.json"
+  },
+  "pull_request_cleanup": {
+    "initial_open_count": 56,
+    "final_open_count": 1,
+    "remaining": [
+      {
+        "repository": "ventura.autor",
+        "pull_request": 12,
+        "status": "externally_blocked",
+        "visible_workflows": [
+          "CI",
+          "Security",
+          "Supply Chain",
+          "Agent Evals",
+          "Ventura Repository Security Baseline"
+        ],
+        "visible_workflows_result": "success",
+        "merge_blocker": "2 of 2 required status checks are expected",
+        "requires_repository_settings_admin": true
+      }
+    ]
+  },
+  "security_evidence": {
+    "ventura.SEG": {
+      "codeql": "success",
+      "ci": "success",
+      "security": "success",
+      "autonomy_gate": "success",
+      "production_standard": "success",
+      "custom_check_context_auditor": "scripts/validate_check_names.sh"
+    },
+    "immutable_action_pinning_applied_to": [
+      "ventura.SEG",
+      "ventura-pro-agro",
+      "ventura-pro",
+      "ventura-agents1",
+      "ventura-art",
+      "ventura-aifree",
+      "Ventura.ai-animation",
+      "ventura-vision",
+      "ventura-voice",
+      "ventura-game",
+      "ventura-genart",
+      "ventura-social"
+    ]
+  },
+  "eval_evidence": {
+    "ventura.system": [
+      "functional router tests",
+      "model-registry freshness check",
+      "router benchmark smoke"
+    ],
+    "ventura-agents1": [
+      "Agent Evals workflow",
+      "release eval gate"
+    ],
+    "ventura-agents-2": [
+      "behavioral evals",
+      "autonomy gate"
+    ],
+    "ventura-pro": [
+      "Agent Evals workflow",
+      "semantic eval cases",
+      "external-output scorer",
+      "release eval gate"
+    ],
+    "ventura.autor": [
+      "Agent Evals workflow on PR #12",
+      "semantic eval cases",
+      "external-output scorer"
+    ]
+  },
+  "release_gate_evidence": {
+    "ventura.SEG": ["SemVer/version validation", "tests", "coverage", "Bandit", "pip-audit", "SPDX SBOM", "SHA256SUMS"],
+    "ventura-pro-agro": ["SemVer/project-version validation", "Ruff", "80% coverage gate", "Bandit", "pip-audit", "SPDX SBOM", "SHA256SUMS"],
+    "ventura-pro": ["SemVer/version validation", "eval gate", "provenance", "SPDX SBOM", "SHA256SUMS"],
+    "ventura-agents1": ["SemVer/version validation", "eval gate", "provenance", "SPDX SBOM", "SHA256SUMS"],
+    "ventura-aifree": ["SemVer/version validation", "tests", "lint", "build", "SPDX SBOM", "SHA256SUMS"],
+    "Ventura.ai-animation": ["SemVer/version validation", "tests", "lint", "build", "SPDX SBOM", "SHA256SUMS"]
+  },
+  "dependency_decisions": {
+    "merged_after_green_ci": [
+      "@types/node 26 in ventura-aifree",
+      "@types/node 26 in Ventura.ai-animation",
+      "Vitest 4.1.10 in Ventura.ai-animation"
+    ],
+    "held_due_to_verified_incompatibility": [
+      "ESLint 10 in ventura-aifree",
+      "ESLint 10 in Ventura.ai-animation",
+      "TypeScript 7 in ventura-aifree",
+      "TypeScript 7 in Ventura.ai-animation"
+    ]
+  },
+  "profile_readme": {
+    "status": "blocked_external",
+    "missing_repositories": ["venturalabs-ai/venturalabs-ai", "venturalabs-ai/.github"],
+    "connector_can_create_repository": false
+  },
+  "out_of_scope_or_unavailable": [
+    "Branch Protection administration",
+    "Rulesets administration",
+    "creation of the missing profile repository",
+    "write access to the unconnected venturalabsAI account or organization"
+  ]
+}
